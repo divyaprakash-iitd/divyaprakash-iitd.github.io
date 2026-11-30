@@ -7,6 +7,41 @@ author_profile: true
 
 {% include base_path %}
 
+{% comment %}
+  Tools come from _data/teaching_tools.yml; courses are entries in the _teaching collection.
+  Each section appears only when it has something in it.
+{% endcomment %}
+
+<p class="teaching-intro">Interactive tools I made for teaching{% if site.teaching.size > 0 %}, and the courses I have taught{% endif %}.</p>
+
+{% if site.data.teaching_tools.size > 0 %}
+<h2 id="interactive-tools">Interactive teaching tools</h2>
+<div class="teach-tools">
+{% for tool in site.data.teaching_tools %}
+  {% assign first = tool.url | slice: 0 %}
+  {% if first == '/' %}{% assign href = base_path | append: tool.url %}{% else %}{% assign href = tool.url %}{% endif %}
+  <article class="teach-tool">
+    <a class="teach-tool__shot" href="{{ href }}">
+      <img src="{{ base_path }}/images/teaching/{{ tool.image }}" alt="Screenshot of the {{ tool.title }}" loading="lazy">
+    </a>
+    <div class="teach-tool__body">
+      <h3 class="teach-tool__title"><a href="{{ href }}">{{ tool.title }}</a></h3>
+      {% if tool.tools or tool.course %}
+      <p class="teach-tool__tags">{% if tool.course %}<span class="teach-tool__course">{{ tool.course }}</span>{% endif %}{% for t in tool.tools %}<span class="teach-tool__tool">{{ t }}</span>{% endfor %}</p>
+      {% endif %}
+      <p class="teach-tool__text">{{ tool.description }}</p>
+      <p class="teach-tool__links">
+        <a href="{{ href }}">Open the tool →</a>{% for link in tool.links %}<span class="teach-tool__sep">·</span>{% assign lf = link.url | slice: 0 %}<a href="{% if lf == '/' %}{{ base_path }}{% endif %}{{ link.url }}">{{ link.label }}</a>{% endfor %}
+      </p>
+    </div>
+  </article>
+{% endfor %}
+</div>
+{% endif %}
+
+{% if site.teaching.size > 0 %}
+<h2 id="courses">Courses</h2>
 {% for post in site.teaching reversed %}
   {% include archive-single.html %}
 {% endfor %}
+{% endif %}
