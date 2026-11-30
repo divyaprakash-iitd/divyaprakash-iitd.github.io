@@ -1,0 +1,19 @@
+# Interactive teaching tools (rendered by _pages/teaching.html).
+#
+# Each tool is a card on the Teaching page, in the order listed.
+#   image:  a screenshot in /images/teaching/ (about 1200 px wide, WebP)
+#   url:    where the tool runs (site-relative like /stress-transformation-app/, or a full https:// address)
+#   course: optional; the course the tool was used in
+#   links:  optional extra links, each with a label and a url
+
+- title: Stress Transformation Visualizer
+  image: stress-transformation-app.webp
+  url: /stress-transformation-app/
+  tools: [React, TypeScript]
+  description: >-
+    Set a plane stress state with sliders and rotate the element: the transformed stresses appear on the rotated
+    element and on Mohr's circle, together with the principal stresses, the principal plane and the maximum in-plane
+    shear stress. I built it from scratch, with help from Claude (an AI assistant), to use in my tutorials.
+  links:
+    - label: Source code
+      url: https://github.com/divyaprakash-iitd/stress-transformation-app
