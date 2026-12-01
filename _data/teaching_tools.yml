@@ -17,3 +17,17 @@
   links:
     - label: Source code
       url: https://github.com/divyaprakash-iitd/stress-transformation-app
+
+- title: Law of the Wall Explorer
+  image: law-of-the-wall.webp
+  url: /afm/law-of-the-wall/
+  course: Advanced Fluid Mechanics
+  tools: [JavaScript, Python]
+  description: >-
+    The mean velocity near a wall in a turbulent boundary layer, in wall units: the viscous sublayer, buffer and log
+    layers, the log law with adjustable κ and B, and DNS data from the Johns Hopkins Turbulence Databases, whose
+    instantaneous snapshots can be played against their average. It also estimates the first-cell height for a target
+    y⁺ when meshing for CFD. Built with Claude (an AI assistant) from the Python scripts and data I used in class.
+  links:
+    - label: Class scripts and source
+      url: https://github.com/divyaprakash-iitd/afm
