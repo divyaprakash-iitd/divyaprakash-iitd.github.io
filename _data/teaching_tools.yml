@@ -25,9 +25,13 @@
   tools: [JavaScript, Python]
   description: >-
     The mean velocity near a wall in a turbulent boundary layer, in wall units: the viscous sublayer, buffer and log
-    layers, the log law with adjustable κ and B, and DNS data from the Johns Hopkins Turbulence Databases, whose
-    instantaneous snapshots can be played against their average. It also estimates the first-cell height for a target
-    y⁺ when meshing for CFD. Built with Claude (an AI assistant) from the Python scripts and data I used in class.
+    layers, the log law with adjustable κ and B, and DNS data from the Johns Hopkins Turbulence Databases. A converged
+    mean sits on the log law; the profiles I downloaded for class, at one point over a short time, show why turbulence
+    statistics need long averages. A companion notebook downloads the data step by step, and the page also estimates
+    the first-cell height for a target y⁺ when meshing for CFD. Built with Claude (an AI assistant) from the Python
+    scripts and data I used in class.
   links:
+    - label: Download notebook (Colab)
+      url: https://colab.research.google.com/github/divyaprakash-iitd/afm/blob/master/jhtdb_law_of_the_wall.ipynb
     - label: Class scripts and source
       url: https://github.com/divyaprakash-iitd/afm
