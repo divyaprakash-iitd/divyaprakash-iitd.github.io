@@ -25,9 +25,16 @@ Improvement ideas from the October 2026 review. Kept in the repo but excluded fr
 
 ## 3. Leftover template content
 - [x] Sample publications and talks replaced with the real ones (Nov 2026); Publications and Talks are back in the menu.
-- [ ] Teaching: the template's sample pages in `_teaching/` are still published (hidden from the menu). Replace them
-      with the courses taught at Jorhat Engineering College and Institute of Technology Gopeshwar (2018–2020) once the
-      content is ready, and add Teaching to `_data/navigation.yml`; or delete them.
+- [x] Teaching page in the menu, with interactive tools from `_data/teaching_tools.yml`; template samples removed (Dec 2026).
+- [ ] Teaching: add the courses taught at Jorhat Engineering College and Institute of Technology Gopeshwar (2018–2020)
+      as entries in `_teaching/` (the Courses section appears once one exists), and more applets as they come.
+
+## 4. PhD
+- [x] Thesis defended 15 Dec 2026; home page intro says so (no "Dr." or degree claim until it is awarded).
+- [ ] PDF CV (`files/Divyaprakash_CV.pdf`, built from LaTeX elsewhere) still says "2026 (Expected)": update the source
+      and replace the PDF.
+- [ ] When the provisional certificate arrives: CV line "Ph.D., IIT Delhi, 2026". At the 2027 convocation: nothing else
+      needs to change, as the sidebar already reads "PhD, IIT Delhi".
 
 ## Notes for future template updates
 - Upstream template: https://github.com/academicpages/academicpages.github.io (last merged at 7b95833, Oct 2026).
