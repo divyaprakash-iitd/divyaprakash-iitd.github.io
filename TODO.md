@@ -31,8 +31,7 @@ Improvement ideas from the October 2026 review. Kept in the repo but excluded fr
 
 ## 4. PhD
 - [x] Thesis defended 15 Dec 2026; home page intro says so (no "Dr." or degree claim until it is awarded).
-- [ ] PDF CV (`files/Divyaprakash_CV.pdf`, built from LaTeX elsewhere) still says "2026 (Expected)": update the source
-      and replace the PDF.
+- [x] PDF CV (`files/Divyaprakash_CV.pdf`, built from LaTeX elsewhere) updated to "2026 (Defended)" (Dec 2026).
 - [ ] When the provisional certificate arrives: CV line "Ph.D., IIT Delhi, 2026". At the 2027 convocation: nothing else
       needs to change, as the sidebar already reads "PhD, IIT Delhi".
 
