@@ -36,7 +36,7 @@ redirect_from:
 
 <!-- Education
 ======
-* Ph.D. in Numerical Simulations and Multi-Physics Modeling, Indian Institute of Technology Delhi, 2025 (expected)
+* Ph.D., Indian Institute of Technology Delhi, thesis defended December 2026 (degree to be awarded at the 2027 convocation)
 * M.Tech. in Mechanical Engineering (CFD), Indian Institute of Technology Gandhinagar, 2016
 * B.E. in Mechanical Engineering, Dr. Ambedkar Institute of Technology, Bangalore, 2012
 

@@ -27,8 +27,8 @@ redirect_from:
   <h1 class="home-intro__title">Hi, I'm Divyaprakash.</h1>
   <p class="home-intro__lead">
     I'm a Research Engineer at <a href="https://convergecfd.com/">Convergent Science</a> in Pune, where I develop
-    fluid–structure interaction capabilities in the CONVERGE CFD solver. I recently submitted my PhD thesis at
-    IIT Delhi on sensing and transporting particles with arrays of artificial cilia, combining immersed boundary
+    fluid–structure interaction capabilities in the CONVERGE CFD solver. In December 2026 I defended my PhD thesis
+    at IIT Delhi on sensing and transporting particles with arrays of artificial cilia, combining immersed boundary
     methods with machine learning.
   </p>
 </div>
